@@ -1,0 +1,10 @@
+{
+  "proveedores": [
+    { "id": 1, "nombre": "Sony" },
+    { "id": 2, "nombre": "Microsoft" }
+  ],
+  "clientes": [
+    { "id": 1, "nombre": "Juan Pérez" },
+    { "id": 2, "nombre": "Ana Torres" }
+  ]
+}
